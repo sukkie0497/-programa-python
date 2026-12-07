@@ -49,4 +49,4 @@ Productos con descuento: 2
 ======================================================================
 ```
 
-Autor: [Nombre Apellido] · Grupo [número]
+Autor: Gloria Stefanny Tellez Pineda · Grupo 213022_863
